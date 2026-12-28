@@ -1,0 +1,8 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><title>Söz Ver</title><style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:#dcf1cf;color:#14291f;font:500 18px/1.45 Parkinsans,system-ui,sans-serif}main{flex:1;padding:56px 26px 30px;max-width:460px;box-sizing:border-box}h1{font-size:34px;line-height:1.12;letter-spacing:-.03em;margin:0;text-wrap:balance;overflow-wrap:anywhere}p{margin:12px 0 0}footer{background:#167a48;color:#fbfff4;border-radius:34px 34px 0 0;padding:34px 26px 38px}footer>*{max-width:460px}a.d{display:grid;place-items:center;min-height:58px;border-radius:20px;background:#fbfff4;color:#14291f;font-weight:700;font-size:19px;text-decoration:none}a.d:active{transform:scale(.97)}footer p a{color:inherit}b{letter-spacing:.04em}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@400..800&display=swap"></head><body>
+<main><h1 id="b">Söz Ver’e dönülüyor</h1><p id="p">Kendiliğinden dönmezse düğmeye dokun.</p></main>
+<footer><a class="d" id="ac" href="../">Söz Ver’e dön</a></footer>
+<script>
+const q=location.search.slice(1);history.replaceState(null,'','./');
+if(/(^|&)(code|id_token|error)=/.test(q)){const u='intent://giris?'+q+'#Intent;scheme=sozver;package=com.sozver.app;end';document.getElementById('ac').href=u;location.replace(u)}
+else{document.getElementById('b').textContent='Giriş uygulamadan başlar';document.getElementById('p').textContent='Söz Ver’de Ayarlar, Cihazların bölümünü aç.'}
+</script></body></html>
